@@ -1,0 +1,382 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   C.A.S.E. v1.0 — Authentic Analog Portastudio Hardware Styling
+   Model-faithful chassis finishes: CATE 144 (1979) & CATSAM 244 (1982)
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+:root,
+.chassis-tascam-244 {
+  /* CATSAM 244 (1982): Studio Slate-Graphite Fascia & Molded Espresso Side Cheeks */
+  --case-bg: #101217;
+  --case-shell: #1a1e26;
+  --case-header-bg: #151820;
+  --case-cheek-244: #2d2420;
+  --case-cheek-144: #70421e;
+
+  /* Iconic 1982 TASCAM 244 Warm Champagne-Putty / Sand-Grey Brushed Steel Faceplate */
+  --case-faceplate: #d3ccb9;
+  --case-faceplate-alt: #c0b7a3;
+  --case-faceplate-header: #222631;
+  --case-faceplate-header-ink: #f3ede0;
+  --case-faceplate-stripe: #e56d18;
+  --case-face-ink: #1a1814;
+  --case-face-ink-muted: #524b3f;
+
+  /* Slate-Graphite Two-Tone Upper Deck, Meter Bridge & Cassette Bay */
+  --case-bridge: #222732;
+  --case-panel: #282e3b;
+  --case-panel-2: #191d26;
+  --case-timeline-neutral: #1d222c;
+  --case-well: #0e1116;
+  --case-well-ink: #f2f4f8;
+  --case-well-muted: #9aa3b2;
+
+  --case-border: #333a48;
+  --case-border-muted: rgba(255, 255, 255, 0.12);
+  --case-face-divider: rgba(34, 28, 20, 0.24);
+
+  --case-ink: #eff1f5;
+  --case-ink-muted: #a1a9b8;
+
+  /* Authentic 1982 TASCAM Indicators & Accents */
+  --case-accent: #e56d18;
+  --case-accent-ink: #140c05;
+  --case-accent-2: #dda027;
+  --case-accent-2-ink: #151007;
+  --case-danger: #d93529;
+  --case-danger-ink: #fff6f5;
+  --case-ok: #269152;
+  --case-ok-ink: #f3fff8;
+
+  /* Tactile Console Controls */
+  --case-btn-bg: #2e3442;
+  --case-btn-ink: #eef0f5;
+  --case-btn-hover: #3a4254;
+  --case-btn-disabled-bg: #191c23;
+  --case-btn-disabled-ink: #636b7b;
+
+  /* Incandescent Warm Champagne-Amber Analog VU Meters */
+  --case-vu-frame: #16181e;
+  --case-vu-bg: #f5e2b5;
+  --case-vu-ink: #1d1710;
+  --case-vu-red: #bf261b;
+
+  /* Authentic TASCAM 244 Knob & Fader Palette (Cobalt EQ Gain, Ivory EQ Freq, Orange Pan/Pitch, Chrome Trim) */
+  --case-knob-ring: #232731;
+  --case-knob-stroke: rgba(0, 0, 0, 0.72);
+  --case-knob-tick: #3d382f;
+  --case-cap-silver: #d4d8df;
+  --case-cap-ivory: #f5efe0;
+  --case-cap-blue: #276296;
+  --case-cap-red: #c43025;
+  --case-cap-amber: #e56d18;
+  --case-cap-dark: #20242c;
+
+  --case-fader-slot: #0d0e13;
+  --case-fader-cap: #f2ebdb;
+  --case-fader-cap-master: #cd3124;
+
+  --case-ink-shadow: rgba(0, 0, 0, 0.55);
+  --case-modal-backdrop: rgba(8, 9, 12, 0.78);
+  --case-cassette-shell: #1e2128;
+  --case-cassette-label: #f0e8d6;
+}
+
+/* ─── CATE 144 (1979): Oiled Walnut Wood Cheeks, Matte Black Deck & Brushed Silver Aluminum ─── */
+.chassis-teac-144 {
+  --case-bg: #0e1013;
+  --case-shell: #15171b;
+  --case-header-bg: #111317;
+
+  /* Classic 1979 TEAC Bright Cool Brushed Silver Aluminum Faceplate */
+  --case-faceplate: #e2e6ec;
+  --case-faceplate-alt: #cdd3dc;
+  --case-faceplate-header: #131519;
+  --case-faceplate-header-ink: #f3f5f8;
+  --case-faceplate-stripe: #b8c0cc;
+  --case-face-ink: #13151a;
+  --case-face-ink-muted: #464d59;
+  --case-face-divider: rgba(18, 21, 28, 0.22);
+
+  /* Matte Satin Charcoal-Black Upper Bridge & Cassette Bay */
+  --case-bridge: #181a20;
+  --case-panel: #1f222a;
+  --case-panel-2: #14161b;
+  --case-timeline-neutral: #191c22;
+  --case-well: #0b0c0f;
+  --case-well-ink: #f2f4f7;
+  --case-well-muted: #939ba8;
+  --case-border: #2a2e38;
+
+  /* Classic 1979 TEAC Copper-Orange & Slate-Petrol Blue Accents */
+  --case-accent: #d86117;
+  --case-accent-ink: #120b05;
+  --case-accent-2: #d1a32c;
+  --case-accent-2-ink: #141008;
+
+  --case-btn-bg: #262932;
+  --case-btn-ink: #eef1f6;
+  --case-btn-hover: #323642;
+
+  --case-vu-bg: #f8e8c3;
+
+  --case-knob-ring: #1f2229;
+  --case-knob-tick: #393f4a;
+  --case-cap-silver: #dbe0e7;
+  --case-cap-ivory: #f0f2f5;
+  --case-cap-blue: #2e597a;
+  --case-cap-amber: #d86117;
+  --case-cap-dark: #1d2026;
+  --case-fader-cap: #e9edf3;
+  --case-fader-cap-master: #bc2820;
+
+  --case-cassette-shell: #1a1c22;
+  --case-cassette-label: #edf0f4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--case-bg);
+    color: var(--case-ink);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Studio desk backdrop */
+.case-backdrop {
+  background-color: var(--case-bg);
+  background-image: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.03), transparent 65%);
+  color: var(--case-ink);
+}
+
+/* Precision anodized console chassis */
+.case-chassis {
+  background-color: var(--case-shell);
+  border: 1px solid var(--case-border);
+  border-radius: 6px;
+  box-shadow:
+    0 20px 44px rgba(0, 0, 0, 0.58),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* Molded Dark Espresso Side Cheeks (CATSAM 244) */
+.chassis-tascam-244 .machine-cheek {
+  background-color: var(--case-cheek-244);
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 0),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.07) 0%,
+      rgba(0, 0, 0, 0.16) 55%,
+      rgba(0, 0, 0, 0.42) 100%
+    );
+  background-size: 4px 4px, 100% 100%;
+}
+
+/* Oiled Walnut Wood Side Cheeks (CATE 144) */
+.chassis-teac-144 .machine-cheek {
+  background-color: var(--case-cheek-144);
+  background-image:
+    repeating-linear-gradient(
+      180deg,
+      rgba(255, 215, 165, 0.06) 0px,
+      rgba(255, 215, 165, 0.06) 3px,
+      rgba(22, 10, 3, 0.18) 3px,
+      rgba(22, 10, 3, 0.18) 7px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 232, 198, 0.11) 0%,
+      rgba(0, 0, 0, 0.26) 100%
+    );
+}
+
+/* Brushed Metal Mixer Faceplate */
+.machine-faceplate {
+  background-color: var(--case-faceplate);
+  background-image:
+    linear-gradient(180deg, var(--case-faceplate) 0%, var(--case-faceplate-alt) 100%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.04) 0px,
+      rgba(255, 255, 255, 0.04) 1px,
+      rgba(0, 0, 0, 0.02) 1px,
+      rgba(0, 0, 0, 0.02) 3px
+    );
+  color: var(--case-face-ink);
+}
+
+.chassis-tascam-244 .machine-faceplate .case-select,
+.chassis-tascam-244 .machine-faceplate .case-drawn-btn {
+  background-color: #f5f0e4;
+  color: #1a1814;
+  border-color: rgba(34, 28, 20, 0.34);
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+.chassis-teac-144 .machine-faceplate .case-select,
+.chassis-teac-144 .machine-faceplate .case-drawn-btn {
+  background-color: #f4f6f9;
+  color: #13151a;
+  border-color: rgba(18, 22, 30, 0.34);
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.machine-faceplate .case-drawn-btn:hover:not(:disabled) {
+  background-color: #ffffff;
+}
+
+.machine-bridge {
+  background-color: var(--case-bridge);
+  color: var(--case-ink);
+}
+
+.case-panel {
+  background-color: var(--case-panel);
+  border: 1px solid var(--case-border);
+  border-radius: 4px;
+  color: var(--case-ink);
+}
+
+.case-panel-soft {
+  background-color: var(--case-panel-2);
+  border: 1px solid var(--case-border-muted);
+  border-radius: 4px;
+  color: var(--case-ink);
+}
+
+.case-well {
+  background-color: var(--case-well);
+  color: var(--case-well-ink);
+  border: 1px solid var(--case-border);
+  border-radius: 4px;
+}
+
+.hardware-well {
+  background-color: var(--case-well);
+  color: var(--case-well-ink);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.65);
+}
+
+/* Warm Backlit Incandescent VU Meter Glass */
+.vu-glass {
+  background-color: var(--case-vu-bg);
+  background-image: radial-gradient(circle at 50% 62%, #fff3d1 0%, #f1dca9 68%, #dfc182 100%);
+  border: 1px solid rgba(0, 0, 0, 0.55);
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+/* Machined Hardware Console Buttons */
+.case-drawn-btn {
+  background-color: var(--case-btn-bg);
+  color: var(--case-btn-ink);
+  border: 1px solid var(--case-border);
+  border-radius: 4px;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition: transform 80ms ease, background-color 120ms ease, border-color 120ms ease;
+}
+
+.case-drawn-btn:hover:not(:disabled) {
+  background-color: var(--case-btn-hover);
+}
+
+.case-drawn-btn:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+.case-drawn-btn-accent {
+  background-color: var(--case-accent);
+  color: var(--case-accent-ink);
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  border-radius: 4px;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  transition: transform 80ms ease, filter 120ms ease;
+}
+
+.case-drawn-btn-accent:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.case-drawn-btn-accent:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.case-select,
+.case-input {
+  background-color: var(--case-panel-2);
+  color: var(--case-ink);
+  border: 1px solid var(--case-border);
+  border-radius: 4px;
+}
+
+.case-range {
+  accent-color: var(--case-accent);
+}
+
+/* Tactile Servo Keys (CATSAM 244) vs Brushed Mechanical Piano Keys (CATE 144) */
+.transport-key {
+  border: 1px solid rgba(0, 0, 0, 0.55);
+  border-radius: 4px;
+  box-shadow:
+    0 2px 0 #090a0d,
+    0 3px 5px rgba(0, 0, 0, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  transition: transform 80ms ease, box-shadow 80ms ease;
+}
+
+.transport-key:active,
+.transport-key-pressed {
+  transform: translateY(1.5px);
+  box-shadow:
+    0 0.5px 0 #090a0d,
+    inset 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.piano-key {
+  border: 1px solid rgba(0, 0, 0, 0.65);
+  border-top-color: rgba(255, 255, 255, 0.28);
+  border-radius: 2px;
+  box-shadow:
+    0 4px 0 #08090c,
+    0 5px 7px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  transition: transform 95ms ease, box-shadow 95ms ease;
+}
+
+.piano-key:active,
+.piano-key-pressed {
+  transform: translateY(2.5px);
+  box-shadow:
+    0 1.5px 0 #08090c,
+    inset 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
